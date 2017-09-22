@@ -12,7 +12,7 @@ Variable | Origin | Description
 {MaxPlayers} | Built-in | Get the max amount of player slots.
 {Group} | Vault | Get the player's group.
 {Money} | Vault | Get the player's balance.
-{Time} | Built-in | Get the current time in-game.
+{Time} | Built-in | Get the current time.
 {Coords} | Built-in | Get the player's coords(x,y,z).
 {Flight} | Built-in | true/false if player is flying.
 {Health} | Built-in | Get the player's health.
