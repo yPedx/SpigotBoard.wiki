@@ -1,6 +1,9 @@
 ### PlaceholderAPI
 SpigotBoard supports PlaceholderAPI too.
 
+### Vault
+Vault is required for some variables, make sure to install it if you want to use them!
+
 Variable | Origin | Description
 ----------- | ----------- | ---------------
 {Player} | Built-in | Get the player's name.
