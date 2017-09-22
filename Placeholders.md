@@ -7,7 +7,7 @@ Vault is required for some variables, make sure to install it if you want to use
 Variable | Origin | Description
 ----------- | ----------- | ---------------
 {Player} | Built-in | Get the player's name.
-{DisplayName} | Built-in | Get the player's displayname.
+{Displayname} | Built-in | Get the player's displayname.
 {Online} | Built-in | Get the amount of players online.
 {MaxPlayers} | Built-in | Get the max amount of player slots.
 {Group} | Vault | Get the player's group.
