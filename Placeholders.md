@@ -16,6 +16,10 @@ Variable | Origin | Description
 {Coords} | Built-in | Get the player's coords(x,y,z).
 {Flight} | Built-in | true/false if player is flying.
 {Health} | Built-in | Get the player's health.
+{Kills} | Built-in | Get the amount of kills the player has.
+{Deaths} | Built-in | Get the amount of deaths the player has.
+{BlocksBroken} | Built-in | Get the amount of blocks the player has broken.
+{BlocksPlaced} | Built-in | Get the amount of blocks the player has placed.
 {RAM} | Built-in | Get the server RAM.
 {MaxRAM} | Built-in | Get the maximum server RAM.
 {ServerVersion} | Built-in | Get the server version.
