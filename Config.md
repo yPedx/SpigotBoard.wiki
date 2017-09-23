@@ -21,21 +21,23 @@
 # can be found on the wiki page.
 
 
+# Empty lines can be achieved by putting only a '-' (will be replaced with nothing).
 Settings: 
   title: '&cSpigot&7Board'
   text: 
     - '&8» &cPlayer'
     - '&7{Player}'
+    - '-'
     - '&8» &cRank'
     - '&7{Group}'
-    - ''
+    - '-'
     - '&8» &cTime'
     - '&7{Time}'
+    - '-'
     - '&8» &cOnline'
-    - '&7{Online}'
-    - ''
+    - '&7{Online}/{MaxPlayers}'
+    - '-'
     - '&7Remember to'
     - '&7visit the &cwiki&7!'
   toggleCommand: 'scoreboard'
-
 ```
