@@ -11,7 +11,7 @@ Variable | Origin | Description
 {Online} | Built-in | Get the amount of players online.
 {MaxPlayers} | Built-in | Get the max amount of player slots.
 {Group} | Vault | Get the player's group.
-{Money} | Vault | Get the player's balance.
+{Money} | Vault + Essentials | Get the player's balance.
 {Time} | Built-in | Get the current time.
 {Coords} | Built-in | Get the player's coords(x,y,z).
 {Flight} | Built-in | true/false if player is flying.
