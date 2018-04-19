@@ -7,7 +7,7 @@ Vault and Essentials are both required for some variables to work properly. The 
 ### Permission System
 Ranks/groups in Group Manager and PermissionsEx are supported.
 
-Variable | Origin | Description
+Variable | Dependency| Description
 ----------- | ----------- | ---------------
 {Player} | Built-in | Get the player's name.
 {Displayname} | Built-in | Get the player's displayname.
