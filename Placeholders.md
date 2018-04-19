@@ -1,8 +1,11 @@
 ### PlaceholderAPI
 SpigotBoard supports PlaceholderAPI too.
 
-### Vault
-Vault is required for some variables, make sure to install it if you want to use them!
+### Vault & Essentials
+Vault and Essentials are both required for some variables to work properly. The variable dependencies are displayed below.
+
+### Permission System
+Ranks/groups in Group Manager and PermissionsEx are supported.
 
 Variable | Origin | Description
 ----------- | ----------- | ---------------
