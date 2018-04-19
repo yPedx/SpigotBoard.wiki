@@ -1,4 +1,3 @@
-# Welcome
 Here you may find all the information you need to customize SpigotBoard!
 Useful links:
 
