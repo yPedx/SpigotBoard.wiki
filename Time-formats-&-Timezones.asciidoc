@@ -1,3 +1,7 @@
+### Timezones
+List of timezones can be found https://en.wikipedia.org/wiki/List_of_tz_database_time_zones[here].
+
+
   Symbol  Meaning                     Presentation      Examples
   ------  -------                     ------------      -------
    G       era                         text              AD; Anno Domini; A
