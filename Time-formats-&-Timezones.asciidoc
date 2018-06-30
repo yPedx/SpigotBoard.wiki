@@ -1,7 +1,6 @@
 ### Timezones
-How to change the timezone? Click the link below to see a list of timezones.
+How to change the timezone? Click https://en.wikipedia.org/wiki/List_of_tz_database_time_zones[here] to see a list of timezones you may use.
 Example usage: "America/Chicago".
-List of timezones can be found https://en.wikipedia.org/wiki/List_of_tz_database_time_zones[here].
 
 
   Symbol  Meaning                     Presentation      Examples
