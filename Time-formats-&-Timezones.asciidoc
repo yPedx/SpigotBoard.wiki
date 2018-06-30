@@ -2,6 +2,9 @@
 How to change the timezone? Click https://en.wikipedia.org/wiki/List_of_tz_database_time_zones[here] to see a list of timezones you may use.
 Example usage in the config: "America/Chicago".
 
+### Format
+Below are formats/symbols you may use to format the time in the config.
+
 
   Symbol  Meaning                     Presentation      Examples
   ------  -------                     ------------      -------
