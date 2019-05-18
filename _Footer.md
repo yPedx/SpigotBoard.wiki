@@ -1,1 +1,1 @@
-&6&lPrison Rank&8: &7{PRISON_RANK}
+I Really Need {PRISON_RANK} for the plugin Prison 3
