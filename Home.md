@@ -2,8 +2,8 @@ Here you may find all the information you need to customize SpigotBoard!
 Useful links:
 
 ***
-> [Commands | Permissions](https://github.com/yPedx/SpigotBoard/wiki/Commands-%7C-Permissions)
+> [Commands & Permissions](https://github.com/yPedx/SpigotBoard/wiki/Commands-&-Permissions)
 
 > [Placeholders](https://github.com/yPedx/SpigotBoard/wiki/Placeholders)
 
-> [Time formats & Timezones](https://github.com/yPedx/SpigotBoard/wiki/Time-formats-&-Timezones)
+> [Timezone & Time format](https://github.com/yPedx/SpigotBoard/wiki/Timezone-&-Time-format)
