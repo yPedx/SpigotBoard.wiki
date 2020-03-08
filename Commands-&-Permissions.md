@@ -1,5 +1,4 @@
-### {toggleCommand}
-The toggle command can be changed in the config.
+Below is a list of commands as well as the permission needed to use it. The toggle command may be changed in the config.
 
 Command | Permission | Description
 ----------- | ----------- | ---------------
