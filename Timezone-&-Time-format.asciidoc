@@ -14,16 +14,16 @@ Below are symbols you may use to format the time in the config. The examples are
    M/L     month-of-year               7; 07; Jul; July; J
    d       day-of-month                10
 
-   W       week-of-month               4
-   E       day-of-week                 Tue; Tuesday; T
-   e/c     localized day-of-week       2; 02; Tue; Tuesday; T
-   F       week-of-month               3
+   W       week-of-month                4
+   E       day-of-week                  Tue; Tuesday; T
+   e/c     localized day-of-week        2; 02; Tue; Tuesday; T
+   F       week-of-month                3
 
-   a       am-pm-of-day                PM
-   h       clock-hour-of-am-pm (1-12)  12
-   K       hour-of-am-pm (0-11)        0
-   k       clock-hour-of-am-pm (1-24)  0
+   a       am-pm-of-day                 PM
+   h       clock-hour-of-am-pm (1-12)   12
+   K       hour-of-am-pm (0-11)         0
+   k       clock-hour-of-am-pm (1-24)   0
 
-   H       hour-of-day (0-23)          0
-   m       minute-of-hour              30
-   s       second-of-minute            55
+   H       hour-of-day (0-23)           0
+   m       minute-of-hour               30
+   s       second-of-minute             55
