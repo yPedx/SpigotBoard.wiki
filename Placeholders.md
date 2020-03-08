@@ -6,21 +6,21 @@ Placeholders (like economy and groups/ranks) from Vault must go through Placehol
 
 Variable | Dependency| Description
 ----------- | ----------- | ---------------
-{player} | none | Get the player's name.
-{displayname} | none  | Get the player's displayname.
-{online-players} | none   | Get the amount of players online.
-{max-players} | none   | Get the max amount of player slots.
-{time} | none   | Get the current time.
-{x} | none   | Get the player's x coords.
-{y} | none   | Get the player's x coords.
-{z} | none  | Get the player's x coords.
-{Flight} | Built-in | true/false if player is flying.
-{Health} | Built-in | Get the player's health.
-{Kills} | Built-in | Get the amount of kills the player has.
-{Deaths} | Built-in | Get the amount of deaths the player has.
-{BlocksBroken} | Built-in | Get the amount of blocks the player has broken.
-{BlocksPlaced} | Built-in | Get the amount of blocks the player has placed.
-{RAM} | Built-in | Get the server RAM.
-{MaxRAM} | Built-in | Get the maximum server RAM.
-{ServerVersion} | Built-in | Get the server version.
-{Port} | Built-in | Get the server port.
+{player} | Get the player's name.
+{displayname} | Get the player's displayname.
+{online-players} | Get the amount of players online.
+{max-players} | Get the max amount of player slots.
+{time} | Get the current time.
+{x} | Get the player's x coords.
+{y} | Get the player's y coords.
+{z} | Get the player's z coords.
+{flight} | true/false if player is flying.
+{health} | Get the player's health.
+{kills} | Get the player's kill count.
+{deaths} | Get the player's death count.
+{blocks-broken} | Get the amount of blocks the player has broken.
+{blocks-placed} | Get the amount of blocks the player has placed.
+{usedram} | Get the used server RAM.
+{maxram} | Get the maximum server RAM.
+{server-version} | Get the server version.
+{port} | Get the server port.
