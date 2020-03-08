@@ -1,22 +1,19 @@
 ### PlaceholderAPI
 SpigotBoard supports PlaceholderAPI too.
 
-### Vault & Essentials
-Vault and Essentials are both required for some variables to work properly. The variable dependencies are displayed below.
-
-### Permission System
-Ranks/groups in Group Manager and PermissionsEx are supported.
+### Vault & Ranks
+Placeholders (like economy and groups/ranks) from Vault must go through PlaceholderAPI. To do this, simply install the vault extension for PlaceholderAPI using the in-game command **/papi ecloud download vault**
 
 Variable | Dependency| Description
 ----------- | ----------- | ---------------
-{Player} | Built-in | Get the player's name.
-{Displayname} | Built-in | Get the player's displayname.
-{Online} | Built-in | Get the amount of players online.
-{MaxPlayers} | Built-in | Get the max amount of player slots.
-{Group} | Vault + Permission System | Get the player's group.
-{Money} | Vault + Essentials | Get the player's balance.
-{Time} | Built-in | Get the current time.
-{Coords} | Built-in | Get the player's coords(x,y,z).
+{player} | none | Get the player's name.
+{displayname} | none  | Get the player's displayname.
+{online-players} | none   | Get the amount of players online.
+{max-players} | none   | Get the max amount of player slots.
+{time} | none   | Get the current time.
+{x} | none   | Get the player's x coords.
+{y} | none   | Get the player's x coords.
+{z} | none  | Get the player's x coords.
 {Flight} | Built-in | true/false if player is flying.
 {Health} | Built-in | Get the player's health.
 {Kills} | Built-in | Get the amount of kills the player has.
