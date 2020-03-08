@@ -1,5 +1,5 @@
 ### PlaceholderAPI
-SpigotBoard supports PlaceholderAPI too.
+All external placeholders go through PlaceholderAPI.
 
 ### Vault & Ranks
 Placeholders (like economy and groups/ranks) from Vault must go through PlaceholderAPI. To do this, simply install the vault extension for PlaceholderAPI using the in-game command **/papi ecloud download vault**
