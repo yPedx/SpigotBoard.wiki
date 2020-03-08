@@ -3,7 +3,7 @@ Click https://en.wikipedia.org/wiki/List_of_tz_database_time_zones[here] to view
 Example usage in the config: "America/Chicago".
 
 ### Format
-Below are symbols you may use to format the time in the config.
+Below are symbols you may use to format the time in the config. The examples are what's actually displayed on the scoreboard. Full list of symbols can be found https://docs.oracle.com/javase/8/docs/api/java/time/format/DateTimeFormatter.html[here].
 
 
   Symbol  Meaning                     Examples
