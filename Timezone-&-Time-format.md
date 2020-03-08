@@ -1,5 +1,5 @@
-### Timezones
-How to change the timezone? Click https://en.wikipedia.org/wiki/List_of_tz_database_time_zones[here] to see a list of timezones you may use.
+### Timezone
+Click https://en.wikipedia.org/wiki/List_of_tz_database_time_zones[here] to view a list of timezones you may use in SpigotBoard.
 Example usage in the config: "America/Chicago".
 
 ### Format
