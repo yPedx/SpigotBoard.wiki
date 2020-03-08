@@ -4,6 +4,8 @@ SpigotBoard supports PlaceholderAPI too.
 ### Vault & Ranks
 Placeholders (like economy and groups/ranks) from Vault must go through PlaceholderAPI. To do this, simply install the vault extension for PlaceholderAPI using the in-game command **/papi ecloud download vault**
 
+The below placeholders come with SpigotBoard and do not depend on any other plugins.
+
 Variable | Description
 ----------- | ---------------
 {player} | Get the player's name.
